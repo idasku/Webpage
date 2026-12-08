@@ -1,17 +1,33 @@
-# Ida Stårvik Skuggerud — Design Portfolio
+# Ida Stårvik Skuggerud — Graphic Design Portfolio
 
-A responsive, single-page portfolio concept for a multidisciplinary graphic designer. It pairs an editorial project grid and introduction with a warm paper palette, expressive serif typography, and restrained scroll reveals.
+Portfolio and graduation showcase for Ida Stårvik Skuggerud, graphic design student at NTNU, graduating [2027].
 
-## Run locally
+**→ [Visit the site](https://[brukernavn].github.io/[repo-navn]/)**
 
-Open `index.html` in a browser, or serve this folder with any static file server. The site uses only HTML and CSS.
+## About
 
-## Make it yours
+This site collects my work in typography, identity, editorial design and packaging, made during my studies at NTNU Gjøvik.
 
-- Replace the name, introduction, contact email, links, and project copy in `index.html`.
-- Edit `cv.html` to add your work history, education, and contact details; the page is linked from the introduction.
-- Each project is an `<article>` with a `data-category`; use `typography`, `packaging`, `identity-branding`, or `editorial` to control its filter.
-- Edit `project-1.html` through `project-6.html` to customize each project detail page and its color photo placeholders.
-- Project imagery is currently represented by solid CSS color panels; change the `--panel-color` values in `styles.css` to customize them.
-- Adjust colors, typography, and spacing from the custom properties at the top of `styles.css`.
-- Project filters use CSS radio controls. Scroll reveals use CSS scroll-driven animations where supported; reduced-motion preferences are respected.
+## Built with
+
+- Handwritten HTML and CSS. No frameworks, no JavaScript.
+- Project filters built with CSS radio controls.
+- Scroll reveals built with CSS scroll-driven animations, with reduced-motion preferences respected.
+- Fully responsive, from mobile to large screens.
+
+## Structure
+
+| File | Content |
+|---|---|
+| `index.html` | Front page: introduction and project grid |
+| `project-1.html` – `project-6.html` | Individual project pages |
+| `cv.html` | Work and education |
+| `styles.css` | All styling; colours and type are set as custom properties at the top |
+
+## Contact
+
+[idaskug@hotmail.no]
+
+---
+
+© [2027] Ida Stårvik Skuggerud. All projects and images are my own work and may not be reused without permission.
