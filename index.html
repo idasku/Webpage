@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="The graphic design practice and selected projects of Ida Stårvik Skuggerud."
+    />
+    <meta name="theme-color" content="#f5f2e9" />
+    <title>Ida Stårvik Skuggerud — Graphic Designer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header" id="top">
+      <a class="wordmark" href="#top" aria-label="Ida Stårvik Skuggerud, home">I<span>®</span></a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="#work">Selected work <span>01</span></a>
+        <a href="#about">A little about me <span>02</span></a>
+        <a href="cv.html">CV <span>↗</span></a>
+        <a class="nav-contact" href="#contact">Contact<span>↗</span></a>
+      </nav>
+      <p class="availability"><span class="status-dot"></span> Available for select projects</p>
+    </header>
+
+    <main id="main">
+      <section class="hero page-wrap" aria-labelledby="hero-title">
+        <div class="hero-meta mono reveal">
+          <span>Independent designer</span>
+          <span>Based in Norway<br />Innlandet</span>
+          <span class="hero-edition">Portfolio / 2025—27</span>
+        </div>
+
+        <h1 class="hero-title reveal" id="hero-title">
+          This page is<br />
+          <span class="title-second"><em>under construction.</em></span>
+        </h1>
+
+        <div class="hero-bottom reveal">
+          <p class="hero-intro">
+            I’m Ida — a graphic designer drawn to the spaces where
+            <span>image, typography, and ideas meet.</span>
+          </p>
+          <a class="round-link" href="#work" aria-label="Explore selected work">
+            <span>Explore<br />the work</span><span class="round-arrow" aria-hidden="true">↓</span>
+          </a>
+        </div>
+
+        <div class="hero-image reveal">
+          <div class="image-note mono"><span>Project #0</span>Display one chosen project or a photography here</div>
+        </div>
+      </section>
+
+      <section class="work-section page-wrap" id="work" aria-labelledby="work-title">
+        <div class="section-heading reveal">
+          <div>
+            <p class="eyebrow mono"><span>01</span> A selection of things made by me</p>
+            <h2 id="work-title">Selected <em>work</em></h2>
+          </div>
+          <p class="section-aside">A collection of collaborations,<br />questions & curiosity.</p>
+        </div>
+
+        <input class="filter-radio" type="radio" name="project-filter" id="filter-all" checked />
+        <input class="filter-radio" type="radio" name="project-filter" id="filter-typography" />
+        <input class="filter-radio" type="radio" name="project-filter" id="filter-packaging" />
+        <input class="filter-radio" type="radio" name="project-filter" id="filter-identity-branding" />
+        <input class="filter-radio" type="radio" name="project-filter" id="filter-editorial" />
+
+        <div class="filter-row reveal">
+          <p class="mono filter-label">Filter by</p>
+          <div class="filters" role="radiogroup" aria-label="Filter projects">
+            <label class="filter-button" for="filter-all">All <span>06</span></label>
+            <label class="filter-button" for="filter-typography">Typography</label>
+            <label class="filter-button" for="filter-packaging">Packaging</label>
+            <label class="filter-button" for="filter-identity-branding">Identity/branding</label>
+            <label class="filter-button" for="filter-editorial">Editorial</label>
+          </div>
+          <p class="mono project-count">Browse projects</p>
+        </div>
+
+        <!-- Edit a project's title, category, color panel, and tags together in each card. -->
+        <div class="project-grid">
+          <article class="project-card project-card--wide reveal" data-category="identity-branding">
+            <a class="project-link" href="project-1.html" aria-label="View Project #1, Identity/branding">
+              <div class="project-image image-field">
+                <span class="project-number mono">01 / 06</span>
+                <span class="project-open" aria-hidden="true">↗</span>
+              </div>
+              <div class="project-caption">
+                <h3>Project #1</h3>
+                <p class="mono">Identity/branding <span>2025</span></p>
+              </div>
+            </a>
+          </article>
+
+          <article class="project-card project-card--offset reveal" data-category="editorial">
+            <a class="project-link" href="project-2.html" aria-label="View Project #2, Editorial">
+              <div class="project-image image-shape">
+                <span class="project-number mono">02 / 06</span>
+                <span class="project-open" aria-hidden="true">↗</span>
+              </div>
+              <div class="project-caption">
+                <h3>Project #2</h3>
+                <p class="mono">Editorial <span>2025</span></p>
+              </div>
+            </a>
+          </article>
+
+          <article class="project-card reveal" data-category="typography">
+            <a class="project-link" href="project-3.html" aria-label="View Project #3, Typography">
+              <div class="project-image image-monument">
+                <span class="project-number mono">03 / 06</span>
+                <span class="project-open" aria-hidden="true">↗</span>
+              </div>
+              <div class="project-caption">
+                <h3>Project #3</h3>
+                <p class="mono">Typography <span>2024</span></p>
+              </div>
+            </a>
+          </article>
+
+          <article class="project-card project-card--wide reveal" data-category="packaging">
+            <a class="project-link" href="project-4.html" aria-label="View Project #4, Packaging">
+              <div class="project-image image-gather">
+                <span class="project-number mono">04 / 06</span>
+                <span class="project-open" aria-hidden="true">↗</span>
+              </div>
+              <div class="project-caption">
+                <h3>Project #4</h3>
+                <p class="mono">Packaging <span>2024</span></p>
+              </div>
+            </a>
+          </article>
+
+          <article class="project-card project-card--offset reveal" data-category="editorial">
+            <a class="project-link" href="project-5.html" aria-label="View Project #5, Editorial">
+              <div class="project-image image-worlds">
+                <span class="project-number mono">05 / 06</span>
+                <span class="project-open" aria-hidden="true">↗</span>
+              </div>
+              <div class="project-caption">
+                <h3>Project #5</h3>
+                <p class="mono">Editorial <span>2024</span></p>
+              </div>
+            </a>
+          </article>
+
+          <article class="project-card reveal" data-category="typography">
+            <a class="project-link" href="project-6.html" aria-label="View Project #6, Typography">
+              <div class="project-image image-translation">
+                <span class="project-number mono">06 / 06</span>
+                <span class="project-open" aria-hidden="true">↗</span>
+              </div>
+              <div class="project-caption">
+                <h3>Project #6</h3>
+                <p class="mono">Typography <span>2024</span></p>
+              </div>
+            </a>
+          </article>
+        </div>
+      </section>
+
+      <section class="interlude" aria-label="Design philosophy">
+        <p class="interlude-label mono reveal">A note on the process <span>✳</span></p>
+        <p class="interlude-quote reveal">
+          “Still searching,<br />
+          <em>still in between,</em><br />
+          making something along the way.”
+        </p>
+      </section>
+
+      <section class="about-section page-wrap" id="about" aria-labelledby="about-title">
+        <div class="about-top reveal">
+          <p class="eyebrow mono"><span>02</span> A little about me</p>
+          <span class="about-mark" aria-hidden="true">
+        </div>
+        <div class="about-content">
+          <h2 class="about-title reveal" id="about-title">
+            Just one more iteration.<br /><em>I promise.</em>
+          </h2>
+          <div class="about-copy reveal">
+            <p>
+              Hello, I’m Ida. I'm a graphic designer educated at NTNU in Gjøvik. I'm
+              passionate about books, paintings, old art and details that tie them together.
+            </p>
+            <p>
+              My work doesn't have a defined style. I move between minimalism, mixing mediums
+              and work where typography dominate. I like organic design, but I also like
+              being bold and make something with a little feeling in it.
+            </p>
+            <p>
+              I’m still figuring out what “my style” means. For now, I’m happy
+              in the in-between.
+            </p>
+            <a class="text-link" href="cv.html">View my CV <span>↗</span></a>
+          </div>
+        </div>
+        <div class="about-foot mono reveal">
+          <span>Currently collecting: interesting type & good questions</span>
+          <span>Always open to a nice conversation.</span>
+        </div>
+      </section>
+
+      <section class="contact-section" id="contact" aria-labelledby="contact-title">
+        <div class="contact-inner page-wrap">
+          <p class="eyebrow mono reveal"> Something on your mind?</p>
+          <h2 class="contact-title reveal" id="contact-title">Contact me<br /><em>to make a difference</em></h2>
+          <div class="contact-bottom reveal">
+            <a class="contact-link" href="mailto:idaskug@hotmail.no">
+              <span>idaskug@hotmail.no</span><span aria-hidden="true">↗</span>
+            </a>
+            <p class="mono">For a project, a question,<br />or just to say hello.</p>
+          </div>
+        </div>
+
+        <footer class="site-footer page-wrap">
+          <a class="wordmark" href="#top" aria-label="Back to top">I<span>®</span></a>
+          <p class="mono">Example text</p>
+          <div class="footer-links mono">
+            <a href="https://www.instagram.com/idaskugg/" target="_blank" rel="noreferrer">Instagram ↗</a>
+            <a href="mailto:idaskug@hotmail.no">Email ↗</a>
+          </div>
+          <p class="mono copyright">© 2027 Ida Stårvik Skuggerud </p>
+        </footer>
+
+      </section>
+    </main>
+
+  </body>
+</html>
