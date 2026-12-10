@@ -26,7 +26,7 @@ This site collects my work in typography, identity, editorial design and packagi
 
 ## Contact
 
-[idaskug@hotmail.no]
+[email]
 
 ---
 
