@@ -54,8 +54,60 @@
           </a>
         </div>
 
-        <div class="hero-image reveal">
-          <div class="image-note mono"><span>Project #0</span>Display one chosen project or a photography here</div>
+        <div class="hero-carousel reveal" role="region" aria-roledescription="carousel" aria-label="Featured projects">
+          <div class="hero-image" role="radiogroup" aria-label="Choose a featured project">
+            <input class="hero-carousel-state" type="radio" name="featured-project" id="featured-project-1" aria-label="Show Project 1, identity and branding" />
+            <input class="hero-carousel-state" type="radio" name="featured-project" id="featured-project-2" aria-label="Show Project 2, editorial" />
+            <input class="hero-carousel-state" type="radio" name="featured-project" id="featured-project-3" aria-label="Show Project 3, typography" />
+            <input class="hero-carousel-state" type="radio" name="featured-project" id="featured-project-4" aria-label="Show Project 5, editorial" />
+            <input class="hero-carousel-state" type="radio" name="featured-project" id="featured-project-5" aria-label="Show Project 6, typography" />
+
+            <div class="hero-slide image-field" data-slide="1">
+              <a class="hero-slide-link" href="project-1.html" aria-label="View Project #1, identity and branding">
+                <div class="image-note mono"><span>Project #1</span><span>Identity/branding · 2025</span></div>
+              </a>
+              <div class="hero-carousel-controls">
+                <label class="hero-carousel-button" for="featured-project-5" aria-label="Previous featured project"><span aria-hidden="true">←</span></label>
+                <label class="hero-carousel-button" for="featured-project-2" aria-label="Next featured project"><span aria-hidden="true">→</span></label>
+              </div>
+            </div>
+            <div class="hero-slide image-shape" data-slide="2">
+              <a class="hero-slide-link" href="project-2.html" aria-label="View Project #2, editorial">
+                <div class="image-note mono"><span>Project #2</span><span>Editorial · 2025</span></div>
+              </a>
+              <div class="hero-carousel-controls">
+                <label class="hero-carousel-button" for="featured-project-1" aria-label="Previous featured project"><span aria-hidden="true">←</span></label>
+                <label class="hero-carousel-button" for="featured-project-3" aria-label="Next featured project"><span aria-hidden="true">→</span></label>
+              </div>
+            </div>
+            <div class="hero-slide image-monument" data-slide="3">
+              <a class="hero-slide-link" href="project-3.html" aria-label="View Project #3, typography">
+                <div class="image-note mono"><span>Project #3</span><span>Typography · 2024</span></div>
+              </a>
+              <div class="hero-carousel-controls">
+                <label class="hero-carousel-button" for="featured-project-2" aria-label="Previous featured project"><span aria-hidden="true">←</span></label>
+                <label class="hero-carousel-button" for="featured-project-4" aria-label="Next featured project"><span aria-hidden="true">→</span></label>
+              </div>
+            </div>
+            <div class="hero-slide image-worlds" data-slide="4">
+              <a class="hero-slide-link" href="project-5.html" aria-label="View Project #5, editorial">
+                <div class="image-note mono"><span>Project #5</span><span>Editorial · 2024</span></div>
+              </a>
+              <div class="hero-carousel-controls">
+                <label class="hero-carousel-button" for="featured-project-3" aria-label="Previous featured project"><span aria-hidden="true">←</span></label>
+                <label class="hero-carousel-button" for="featured-project-5" aria-label="Next featured project"><span aria-hidden="true">→</span></label>
+              </div>
+            </div>
+            <div class="hero-slide image-translation" data-slide="5">
+              <a class="hero-slide-link" href="project-6.html" aria-label="View Project #6, typography">
+                <div class="image-note mono"><span>Project #6</span><span>Typography · 2024</span></div>
+              </a>
+              <div class="hero-carousel-controls">
+                <label class="hero-carousel-button" for="featured-project-4" aria-label="Previous featured project"><span aria-hidden="true">←</span></label>
+                <label class="hero-carousel-button" for="featured-project-1" aria-label="Next featured project"><span aria-hidden="true">→</span></label>
+              </div>
+            </div>
+          </div>
         </div>
       </section>
 
@@ -214,8 +266,8 @@
           <p class="eyebrow mono reveal"> Something on your mind?</p>
           <h2 class="contact-title reveal" id="contact-title">Contact me<br /><em>to make a difference</em></h2>
           <div class="contact-bottom reveal">
-            <a class="contact-link" href="idaskdesign@outlook.com">
-              <span>idaskdesign@outlook.com<span aria-hidden="true">↗</span>
+            <a class="contact-link" href="mailto:idaskdesign@outlook.com">
+              <span>idaskdesign@outlook.com</span><span aria-hidden="true">↗</span>
             </a>
             <p class="mono">For a project, a question,<br />or just to say hello.</p>
           </div>
@@ -223,11 +275,10 @@
 
         <footer class="site-footer page-wrap">
           <a class="wordmark" href="#top" aria-label="Back to top">I<span>®</span></a>
-          <p class="mono">Example text</p>
-          <div class="footer-links mono">
-            <a href="https://www.instagram.com/idaskugg/" target="_blank" rel="noreferrer">Instagram ↗</a>
-            <a href="mailto:idaskdesign@outlook.com">Email ↗</a>
-          </div>
+          <nav class="footer-links mono" aria-label="Social and contact links">
+            <a href="https://www.instagram.com/idaskugg/" target="_blank" rel="noreferrer">Instagram <span aria-hidden="true">↗</span></a>
+            <a href="mailto:idaskdesign@outlook.com">Email <span aria-hidden="true">↗</span></a>
+          </nav>
           <p class="mono copyright">© 2027 Ida Stårvik Skuggerud </p>
         </footer>
 
