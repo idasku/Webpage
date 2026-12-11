@@ -2,7 +2,7 @@
 
 Portfolio and graduation showcase for Ida Stårvik Skuggerud, graphic design student at NTNU, graduating [2027].
 
-**→ [Visit the site](https://[brukernavn].github.io/[repo-navn]/)**
+**→ [Visit the site](https://idasku.github.io/Webpage/)**
 
 ## About
 
@@ -26,7 +26,7 @@ This site collects my work in typography, identity, editorial design and packagi
 
 ## Contact
 
-[email]
+[idaskdesign@outlook.com]
 
 ---
 
